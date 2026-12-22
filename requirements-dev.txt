@@ -11,7 +11,7 @@ httpx2==2.13.1
 
 # Pinned editable-install backend. Use pip --no-build-isolation so this reviewed
 # version is used without fetching an implicit build environment.
-setuptools==83.0.0
+setuptools==84.1.0
 wheel==0.48.0
 
 ruff==0.17.0
